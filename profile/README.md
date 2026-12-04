@@ -44,3 +44,12 @@
   <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat" alt="Adobe Photoshop" />
   <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=flat" alt="Adobe Premiere Pro" />
 </p>
+
+<br>
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_PERSONAL_USERNAME&theme=dark&hide_border=false&include_all_commits=false&count_private=false&show_icons=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_PERSONAL_USERNAME&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+</p>
