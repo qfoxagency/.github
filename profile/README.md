@@ -1,88 +1,44 @@
 <div align="center">
-  <img src="https://qfox.in/assets/img/logo.png" height="90" alt="QFOX Agency Logo" />
+  <img src="https://qfox.in/assets/img/logo.png" height="80" alt="Qfox Agency Logo" />
 
-  # **QFOX Agency**
-  ### *Creative, Digital & Media Solutions*
-  
-  🚀 Web Development • SaaS • Automation • Branding • Media Tech
+  # Qfox Agency
+  ### *All digital solutions under one roof*
+
+  We turn ideas into impactful digital experiences. We combine technology, creative design, and digital marketing to help businesses grow and stand out.
 </div>
 
----
+<h2 align="center">Our Services</h2>
 
-## 🧭 **About Us**
-QFOX Agency is a modern tech & media solutions firm delivering high-quality websites, custom SaaS tools, automations, and creative solutions for businesses, startups, and educational institutions.
+<table align="center">
+  <tr>
+    <td valign="top">
+      <ul>
+        <li><strong>Website Development</strong></li>
+        <li><strong>App Development</strong></li>
+        <li><strong>IT Technical Support</strong></li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li><strong>Graphic Design</strong></li>
+        <li><strong>Photo &amp; Videography</strong></li>
+        <li><strong>Digital Marketing</strong></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-We combine clean design, solid engineering, and dependable service to help brands grow digitally.
-
----
-
-## 💼 **What We Do**
-- **Custom Website Development** (PHP, HTML/SCSS/JS)
-- **SaaS Products** (Link-in-Bio, URL tools, Automation tools)
-- **Education Tech Solutions** (internship portals, exam systems, student dashboards)
-- **Social Media & Digital Branding**
-- **Automation Workflows** (n8n, API integrations)
-- **College & Institute Websites**
-
----
-
-## 🛠️ **Tech Stack**
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS/SCSS-CC6699?style=flat&logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hostinger-682AE9?style=flat&logo=hostinger&logoColor=white" />
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Hostinger-673DE6?style=flat&logo=hostinger&logoColor=white" alt="Hostinger" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=flat&logo=googleads&logoColor=white" alt="Google Ads" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=flat" alt="Adobe Premiere Pro" />
 </p>
-
----
-
-## 🔥 **Featured Projects**
-Here are some of the solutions we build & maintain:
-
-### ⭐ **1. Link-in-Bio SaaS (PHP + MySQL)**  
-Customizable profiles, animations, analytics, automation & QR tools.
-
-### ⭐ **2. QFOX Agency Official Website**  
-Modern responsive agency website with services, portfolio & support features.
-
-### ⭐ **3. College / Institutional Websites**  
-Lightweight, maintainable PHP systems for academic use.
-
-### ⭐ **4. UI Component Library (SCSS + JS)**  
-Reusable buttons, cards, themes, grids, animations.
-
----
-
-## 📂 **Repository Standards**
-Every public repo includes:
-
-- ➤ Project description  
-- ➤ Installation guide  
-- ➤ Screenshots & demo  
-- ➤ License  
-- ➤ Changelog  
-- ➤ Clean folder structure  
-
-We keep all repositories developer-friendly and well-documented.
-
----
-
-## 📞 **Contact Us**
-**Agency:** QFOX Agency  
-**Website:** https://www.qfox.in  
-**Email:** info@qfox.in  
-**WhatsApp:** +91 90081 92632  
-
----
-
-## 🤝 **Work With Us**
-Want a custom website, SaaS tool, automation, or branding solution?  
-We’d love to collaborate. Open a discussion or contact us directly!
-
-<div align="center">
-  ⭐ *Thank you for visiting our GitHub!* ⭐  
-</div>
