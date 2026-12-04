@@ -50,7 +50,7 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anuswarrrao&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub Stats" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuswarrrao&theme=dark&hide_border=false&layout=compact" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fanuswarrrao&query=%24.public_repos&label=Public%20Repositories&color=181717&logo=github" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fanuswarrrao&query=%24.followers&label=Followers&color=blue&logo=github" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fanuswarrrao&query=%24.following&label=Following&color=green&logo=github" />
 </p>
