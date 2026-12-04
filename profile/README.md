@@ -7,7 +7,7 @@
   We turn ideas into impactful digital experiences. We combine technology, creative design, and digital marketing to help businesses grow and stand out.
 </div>
 
-<h2 align="center">Our Services</h2>
+<h3 align="center">Our Services</h3>
 
 <table align="center">
   <tr>
@@ -27,6 +27,8 @@
     </td>
   </tr>
 </table>
+
+<br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP" />
