@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://qfoxagency.com/assets/images/logos/fox-icon.png" height="100" alt="Qfox Agency Logo" />
+  <img src="https://qfoxagency.com/assets/images/logos/fox-icon.png" height="150" alt="Qfox Agency Logo" />
 
   # Qfox Agency
   ### *All digital solutions under one roof*
